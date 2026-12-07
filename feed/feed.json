@@ -1,8 +1,8 @@
 {
-  "feed_date": "2026-12-06",
-  "generated_at": "2026-12-06T05:57:02.510464+00:00",
+  "feed_date": "2026-12-07",
+  "generated_at": "2026-12-07T06:25:50.007252+00:00",
   "window_days": 3,
-  "count": 30,
+  "count": 20,
   "papers": [
     {
       "journal": "Energy & Environmental Science",
@@ -12,7 +12,7 @@
       "url": "https://doi.org/10.1039/d6ee06061g",
       "abstract_url": "https://doi.org/10.1039/d6ee06061g",
       "pdf_url": null,
-      "is_open_access": null,
+      "is_open_access": false,
       "authors": [
         "Dong-Hao Zhan",
         "Zhao Zheng",
@@ -27,7 +27,7 @@
       "abstract": "High-performance electrolytes are pivotal for achieving high-energy-density and long-cycling lithium (Li) metal batteries, and rational solvent design constitutes an indispensable piece of this puzzle. However, a quantitative correlation between the...",
       "article_type": "journal-article",
       "published_online": "2026-12-05T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:49Z"
+      "discovered_at": "2026-12-07T06:25:35Z"
     },
     {
       "journal": "Energy & Environmental Science",
@@ -51,7 +51,7 @@
       "abstract": "Sodium-inventory accounting links electrolyte chemistry, electrode design and cycling protocols, establishing consistent benchmarks and minimum reporting standards for anode-free sodium metal batteries.",
       "article_type": "journal-article",
       "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:49Z"
+      "discovered_at": "2026-12-07T06:25:35Z"
     },
     {
       "journal": "Energy & Environmental Science",
@@ -75,33 +75,7 @@
       "abstract": "Molecular nitrogen (N₂) is thermodynamically stable and kinetically inert, which fundamentally hinders its direct utilization in chemical synthesis. Non-thermal plasma (NTP) offers an attractive route for nitrogen fixation. However, the...",
       "article_type": "journal-article",
       "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:49Z"
-    },
-    {
-      "journal": "Energy & Environmental Science",
-      "title": "Oxygen-tunnel vertical channels enable programmed dense zinc deposition for stable aqueous batteries",
-      "pub_date": "2026-12-03",
-      "doi": "10.1039/d6ee07330a",
-      "url": "https://doi.org/10.1039/d6ee07330a",
-      "abstract_url": "https://doi.org/10.1039/d6ee07330a",
-      "pdf_url": null,
-      "is_open_access": false,
-      "authors": [
-        "Qianzheng Jin",
-        "Shenbo Guo",
-        "Chen Huang",
-        "Hao-Yu Lian",
-        "Junmin Ge",
-        "Guochuan Tang",
-        "Liya Zhu",
-        "Yifan Wang",
-        "Jiyu Zhang",
-        "Weihua Chen"
-      ],
-      "abstract": "Aqueous zinc-ion batteries (AZIBs) hold significant promise for sustainable energy storage owing to their environmental and safety advantages. Improving zinc plating/stripping reversibility is crucial for AZIBs to maximize material-utilization efficiency...",
-      "article_type": "journal-article",
-      "published_online": "2026-12-03T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:49Z"
+      "discovered_at": "2026-12-07T06:25:35Z"
     },
     {
       "journal": "JACS",
@@ -111,7 +85,7 @@
       "url": "https://doi.org/10.1021/jacs.6c20174",
       "abstract_url": "https://doi.org/10.1021/jacs.6c20174",
       "pdf_url": null,
-      "is_open_access": null,
+      "is_open_access": false,
       "authors": [
         "Xiaofeng Zhang",
         "Jie Lai",
@@ -132,7 +106,7 @@
       "abstract": "Abstract Thermocells (TECs) are promising for directly harvesting the abundant yet largely discarded low-grade waste heat; however, their output power remains constrained by an inherent trade-off between thermopower and ion transport. Here, we decouple this trade-off for n-type Fe2+/3+ TECs through valence-discriminative solvation engineering. Guided by the Born model, where the solvation entropy difference scales with the disparity in solvation configuration between the reduced and oxidized species, we rationally design a synergistic, eutectic electrolyte composed of succinonitrile (SN) and trioxane (TXE). The cyano groups of SN selectively modify the solvation shell of Fe2+ while being completely excluded from the more strongly hydrated Fe3+, maximizing the solvation shell disparity and hence the thermopower. Concurrently, TXE disrupts the bulk water hydrogen-bond network into small, highly mobile clusters, reducing carrier migration and transfer resistance to sustain current. This synergy of thermodynamic selectivity and kinetic facilitation leads to a thermopower of 2.32 mV K–1 and a maximum power density of 238 mW m–2 at ΔT = 50 K, representing nearly 2-fold and 1.5-fold gains over the pristine electrolyte, respectively. When series-connected with p-type TECs, the integrated device delivers a voltage exceeding 1.15 V at ΔT = 30 K, demonstrating practical potential for low-grade heat harvesting.",
       "article_type": "journal-article",
       "published_online": "2026-12-05T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:46Z"
+      "discovered_at": "2026-12-07T06:25:24Z"
     },
     {
       "journal": "JACS",
@@ -154,7 +128,7 @@
       "abstract": "Abstract Li–N2 batteries (LNBs) are considered among the most promising systems used for reversible nitrogen fixation and energy storage. However, the sluggish activation and conversion of N2 on cathodes limit their development. In this work, we synthesized several high-entropy sulfide-polyoxometalate sub-1 nm nanosheet (HES-POM SNSs) cathode catalysts under the function of polyoxometalates and entropy effect at low temperature, where the strong interface coupling facilitates charge transfer from POMs to HESs to enhance the adsorption and activation of N2 and the dynamic shock mitigation system constructed by multimetal sulfides collectively suppress structural collapse of catalysts. Thus, the CoBiMnNiPtSx-phosphomolybdic acid-based LNBs achieve an energy density of 141.94 Wh kg–1 in pouch LNBs, which is comparable to that of commercial LiFePO4 lithium batteries, with high discharge capacity (28672 mAh g–1 at 100 mA g–1, 8581 mAh g–1 at 1000 mA g–1) and ultralong stability (2730 h at 100 mA g–1, 1000 h at 1000 mA g–1) in coin LNBs. This work provides a promising direction for creating practical LNB models.",
       "article_type": "journal-article",
       "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:46Z"
+      "discovered_at": "2026-12-07T06:25:24Z"
     },
     {
       "journal": "JACS",
@@ -194,7 +168,7 @@
       "abstract": "Abstract Flexible metal–organic framework materials offer the opportunity to regulate catalytic sites through guest-responsive structural changes and control of metal oxidation states. Here we report MFM-406, a flexible V(IV) phosphonate framework, that undergoes a structural transformation on desolvation/activation and during catalytic aerobic oxidation of substrates. Desolvation of open-pore MFM-406-op.solv, incorporating six-coordinate V(IV) sites, generates a closed-pore phase MFM-406-cp containing five-coordinate V(IV) sites. Neither dry O2 nor dehydrated substrate alone induces long-range pore opening, whereas their combined exposure generates a narrow-pore phase, MFM-406-np. This demonstrates that the framework can reorganize in different chemical environments, and provides a structural basis for reaction-responsive access to framework V sites. MFM-406 catalyzes both aerobic C(sp3)–H oxidation and alkene epoxidation in the presence of isobutyraldehyde under mild conditions to afford ketones and epoxides with high selectivity and recyclability. Structural, spectroscopic and computational studies support a cooperative process in which framework flexibility and active V(IV) sites promote selective oxidative catalysis.",
       "article_type": "journal-article",
       "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:46Z"
+      "discovered_at": "2026-12-07T06:25:24Z"
     },
     {
       "journal": "JACS",
@@ -220,7 +194,7 @@
       "abstract": "Abstract Proton exchange membrane fuel cells (PEMFCs) designed for heavy-duty vehicle (HDV) applications are required to deliver both high-power output and exceptional durability. However, the limited active site density (ASD, defined as the multiplication of Pt content and electrochemical active surface area (ECSA)), coupled with insufficient activity and stability of active site in the reported Pt-based catalysts at low Pt content, largely impacts the power density and durability of HDV PEMFCs. Herein, we report a new medium-melting-point metal Cd-induced synthetic strategy for the synthesis of Pt-based high-entropy intermetallic (HEI) nanoparticles to greatly boost the power output and durability of HDV PEMFCs. The prepared 50%-L10-HEI catalyst achieves a record ASD of 47.1 m2 gcat–1 (Pt content: 53.3 wt %, ECSA: 88.4 m2 gPt–1), surpassing all previously reported Pt-based intermetallic compound (IMC) catalysts (typically ≤15.0 m2 gcat–1). Notably, the energetic stability of the HEI system not only mitigates particle aggregation during synthesis, thereby improving ASD, but also suppresses particle coarsening under harsh electrochemical conditions. Consequently, the 50%-L10-HEI catalyst exhibits a remarkable current density of 1.81 A cm–2 at 0.7 V and 88.4% retention after 90,000 accelerated stress test (AST) cycles, along with a projected lifetime of &gt;51,000 h, demonstrating exceptional performance and stability. These results far exceed DOE 2030 targets (1.07 A cm–2 after 30,000 h), representing a major advancement toward durable high-power HDV PEMFCs.",
       "article_type": "journal-article",
       "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:46Z"
+      "discovered_at": "2026-12-07T06:25:24Z"
     },
     {
       "journal": "JACS",
@@ -252,32 +226,7 @@
       "abstract": "Abstract O3-type layered oxide cathodes are promising for Na-ion batteries because of their high specific capacity and abundant Na inventory, yet their structural stability remains challenged at high cutoff voltages (≥4.3 V). Here, we report a trivalent-cation cooperative substitution strategy using NaNi0.45Fe0.1Mn0.25Ti0.2O2 (NFMT) as a model O3 cathode. We systematically elucidate how substituting coupled Ni2+/Mn4+ sites with Al3+, Sc3+, or Y3+ modulates crystal structure, local electron density, and electrochemical properties. As the trivalent-cation ionic radius increases, the structural robustness, air stability, and Na+ transport kinetics are progressively improved, with Y3+ affording the best overall performance. Thanks to its large ionic radius and stable d0 electronic configuration, Y3+ increases the d(O–Na–O) from 3.2449 to 3.2533 Å while enhancing electron localization around oxygen anions and reinforces interslab electrostatic repulsion. These effects accelerate Na+ diffusion and stabilize the oxygen framework. Accordingly, at cutoff voltage of 4.3 V, NaNi0.445Fe0.1Mn0.245Ti0.2Y0.01O2 (NFMTY) delivers 185.8 mAh g–1 at 0.1C and 169.9 mAh g–1 at 1C, retaining 74% capacity after 500 cycles and surpassing pristine NFMT (53%) under identical conditions. Moreover, the kilogram-scale NFMTY paired with commercial hard carbon realizes 4.54 Ah pouch cells, which achieve 191.4 Wh kg–1 energy density with 94% capacity retention over 100 cycles.",
       "article_type": "journal-article",
       "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:46Z"
-    },
-    {
-      "journal": "JACS",
-      "title": "Reduction-Potential Engineering Enables Phase-Selective Synthesis of Rh–Bi Intermetallics for Durable Acidic CO2 Electroreduction",
-      "pub_date": "2026-12-03",
-      "doi": "10.1021/jacs.6c17309",
-      "url": "https://doi.org/10.1021/jacs.6c17309",
-      "abstract_url": "https://doi.org/10.1021/jacs.6c17309",
-      "pdf_url": null,
-      "is_open_access": false,
-      "authors": [
-        "Wei Du",
-        "Guangfang Li",
-        "Wei Zhang",
-        "Fei Wang",
-        "Chengxin Zhu",
-        "Wenjin Guo",
-        "Mengting Zhou",
-        "Hui Li",
-        "Rong Chen"
-      ],
-      "abstract": "Abstract Achieving precise control over the composition and structure of intermetallic compounds (IMCs) remains a major challenge in catalyst synthesis. Herein, we report a solvent-engineering strategy that modulates the reduction potentials of Rh and Bi precursors, enabling the phase-selective synthesis of a Rh–Bi IMCs family, including RhBi, RhBi2, RhBi3, and RhBi4. The resulting Rh–Bi IMCs exhibit distinct phase-dependent performance for acidic CO2 electroreduction to formic acid. Among them, RhBi achieves a formic acid Faradaic efficiency (FE) of 90.9% at −1.57 V vs RHE and exhibits exceptional stability for over 300 h under strongly acidic conditions. In situ spectroscopic studies and density functional theory (DFT) calculations reveal that the strong Rh–Bi interaction promotes electron enrichment and enhances K+ adsorption at the catalyst interface. The accumulated K+ establishes a local alkaline interfacial microenvironment and simultaneously stabilizes the key *OCOH intermediate, thereby providing both kinetic and thermodynamic advantages for formic acid production in acidic CO2 electroreduction. Meanwhile, the strengthened Rh–Bi interaction reinforces Bi stabilization against dissolution and contributes to the exceptional structural integrity and durability of the catalyst under harsh acidic conditions. This work establishes reduction-potential engineering as an effective strategy for phase-selective intermetallic synthesis and highlights electrolyte-cation regulation as a powerful approach for designing efficient and durable CO2 reduction catalysts in acidic media.",
-      "article_type": "journal-article",
-      "published_online": "2026-12-03T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:46Z"
+      "discovered_at": "2026-12-07T06:25:24Z"
     },
     {
       "journal": "JACS",
@@ -308,59 +257,7 @@
       "abstract": "Abstract Deploying electrochemical alcohol/aldehyde oxidation (AOR) instead of the sluggish oxygen evolution reaction (OER) can produce valuable products at the anode during water electrolysis and reduce energy input. While Ni is a promising, earth-abundant catalyst for selective AOR, further understanding of the governing mechanisms for Ni-mediated AOR is needed for improved catalyst design. This work combines electrochemical analysis and in situ X-ray absorption spectroscopy (XAS) to probe the oxidation mechanisms of furfuryl alcohol and furfural, both plastic precursors, as a function of potential, reactant concentration, and Ni loading. Initial cyclic voltammetry (CV) analysis suggests that furfural and furfuryl alcohol follow different oxidation mechanisms and that Ni catalyst site utilization decreases with increasing reactant concentration and Ni loading. Furthermore, in situ Ni film composition, derived from linear combination fitting of XANES spectra (Ni(OH)2 vs NiOOH fraction), and current density suggest that, below OER potentials, AOR follows a chemical mechanism mediated by the NiOOH/Ni(OH)2 redox couple. However, results suggest that the reaction mechanism is more complex within the OER regime, and there is a possible shift to a direct reaction, in which Ni remains in the same oxidation state during the reaction. In addition, we highlight the mechanistic differences between the two reactants in a loading study. Increasing Ni loading has a minimal effect on NiOOH generation during furfural oxidation but significantly suppresses NiOOH generation during furfuryl alcohol oxidation, likely due to rapid NiOOH consumption and hindered NiOOH regeneration in thicker, poorly conductive Ni(OH)2 films. Overall, this study leverages in situ XAS and electrochemical analysis to understand different mechanisms in AOR, providing essential insights for future catalyst designs.",
       "article_type": "journal-article",
       "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:46Z"
-    },
-    {
-      "journal": "JACS",
-      "title": "Use of Substrate Analogs and X-ray Spectroscopy Reveals an All Ferrous C-Cluster in CO Dehydrogenase",
-      "pub_date": "2026-12-03",
-      "doi": "10.1021/jacs.6c18505",
-      "url": "https://doi.org/10.1021/jacs.6c18505",
-      "abstract_url": "https://doi.org/10.1021/jacs.6c18505",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/01/22/2026.01.21.700957.full.pdf",
-      "is_open_access": true,
-      "authors": [
-        "Macon Abernathy",
-        "Kareem Aboulhosn",
-        "Christopher Ohmer",
-        "Pavel Afonine",
-        "Stephen Ragsdale",
-        "Ritimukta Sarangi"
-      ],
-      "abstract": "Abstract Carbon monoxide dehydrogenase (CODH) plays a key role in prokaryotic one-carbon metabolism, detoxifying CO and driving CO2 reduction coupled to ATP production in the Wood–Ljungdahl pathway. CODH-II catalyzes the reversible reduction of CO2 to CO with low overpotential and negligible proton reduction at its active-site C cluster, a [NiFe4S4] cluster comprising a [NiFe3S4] subcluster bridged through a cysteine sulfide to a unique pendant Fe, i.e., [Fe3S4–Feu]. Despite crystal structures near 1.0 Å resolution, it remains a long–standing question where the electrons in these catalytically relevant redox states are stored within the C cluster. Using High resolution and conventional X-ray absorption spectroscopy (XAS), EXAFS, EPR, and substrate-analog binding experiments, we clarify the redox assignments of the catalytic and resting states of the C cluster. In its resting, diamagnetic Cox form, CODH contains a Ni2+ coupled with an oxidized [Fe3S4–Feu]2+ cluster. Reductive activation at Fe forms Cred1, which binds CO and its analog, cyanide. Two further sequential electron transfers generates Cred2, which binds CO2 and its analog, cyanate, producing Ni1+ and an all-ferrous [Fe3S4–Feu] component. The results exclude the formation of a Ni0 or a Ni–Fe bond and disfavor carbonite- and hydride-containing models of Cred2. They also shed light on how CODH avoids the thermodynamically unfavorable generation of a CO2 radical anion intermediate formed in other catalytic systems by stabilizing electron density in the heterometallic C cluster, and highlights the value of using substrate analogs in revealing sequential, valence-localized electron transfers in the redox-dependent catalysis.",
-      "article_type": "journal-article",
-      "published_online": "2026-12-03T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:46Z"
-    },
-    {
-      "journal": "JACS",
-      "title": "Silanol-Mediated Formation of Cu@InOx Core–Shell Structure on Silicalite-1 Zeolite for Efficient CO2 Hydrogenation to Methanol",
-      "pub_date": "2026-12-03",
-      "doi": "10.1021/jacs.6c23045",
-      "url": "https://doi.org/10.1021/jacs.6c23045",
-      "abstract_url": "https://doi.org/10.1021/jacs.6c23045",
-      "pdf_url": null,
-      "is_open_access": false,
-      "authors": [
-        "Fanrong Xu",
-        "Hailang Liu",
-        "Zhenghan Zhang",
-        "Yuan Lu",
-        "Jie Tuo",
-        "Ming-Ao Sun",
-        "Hongwei Guo",
-        "Baocheng Lu",
-        "Fei Wang",
-        "Wen Xiong",
-        "Jilong Wang",
-        "Jian Li",
-        "Peng Wu",
-        "Le Xu"
-      ],
-      "abstract": "Abstract The CO2 conversion to green methanol offers a sustainable route to mitigate fossil fuel dependence, yet traditional Cu-based catalysts encounter significant challenges in precisely controlling their interfacial characteristics and surrounding chemical environment, limiting their efficiency and long-term stability. Herein, we report an affinity-driven strategy to fabricate core–shell structured Cu@InOx anchored on silicalite-1 zeolite surface (Cu8.5In2.3/S-1). The abundant silanol groups residing on the zeolite serve as effective anchoring sites for InOx species, which effectively suppress the over-reduction of In3+ to metallic In0 under H2 activation and reaction conditions. Consequently, the InOx species remain in an oxidized, amorphous state and spontaneously migrate to selectively coat the Cu0 surface, driven by the stronger Cu-InOx interaction. The formed thin InOx overlayer effectively stabilizes the interfacial Cu+ species against deep reduction while creating the desirable intimate Cu-InOx interface. The interfacial synergy facilitates efficient CO2/H2 activation and optimizes intermediate transformation, steering the reaction pathway toward methanol. The catalyst achieves the methanol formation rate of 2.9 gMeOH·gCu–1·h–1 with a remarkable stability exceeding 150 h under a high space velocity (30000 mL·gcat–1·h–1). This work establishes a paradigm for stabilizing active sites through nanostructure design and zeolite silanol-mediated anchoring, offering insights into engineering the metal-oxide interface for durable CO2 hydrogenation to methanol.",
-      "article_type": "journal-article",
-      "published_online": "2026-12-03T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:46Z"
+      "discovered_at": "2026-12-07T06:25:24Z"
     },
     {
       "journal": "Science Advances",
@@ -384,7 +281,7 @@
       "abstract": "At salinities relevant to zero liquid discharge applications, ion transport in nanofiltration (NF) membranes is generally assumed to be governed primarily by steric and dielectric effects because electrostatic interactions are expected to be strongly screened at high salinities. Here, we show that polyamide NF membranes do not follow this conventional behavior. NF experiments conducted with NaCl solutions up to 3.6 M reveal a continuous decrease in salt rejection with increasing salinity, indicating that electrostatic effects remain important even under ultrahigh-salinity conditions. By combining ion partitioning measurements, membrane-potential analysis, and molecular dynamics simulations, we demonstrate that electrostatic interactions persist both at the membrane-solution interface and within membrane pores. Ion partitioning experiments show that Donnan exclusion is weakened but not eliminated at high salinity, while membrane-potential measurements reveal persistent cation-selective transport even near the membrane isoelectric point, indicating intrapore electrostatic contributions beyond interfacial charge effects. Molecular dynamics simulations further demonstrate that charged and uncharged polyamide membranes exhibit distinct ion transport behavior and electrostatic energy landscapes across the entire salinity range investigated. These findings challenge the prevailing assumption that electrostatic interactions become negligible in highly concentrated electrolytes and suggest that nanoconfinement fundamentally alters electrostatic screening within membrane pores. The results provide insight into ion transport mechanisms in NF membranes and have important implications for the design of membrane processes for high-salinity separations and zero liquid discharge applications.",
       "article_type": "journal-article",
       "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:45Z"
+      "discovered_at": "2026-12-07T06:25:21Z"
     },
     {
       "journal": "Science Advances",
@@ -405,17 +302,150 @@
       "abstract": "Nitrogen fixation by marine microorganisms sustains ocean productivity. The symbiotic cyanobacterium UCYN-A, recently redescribed as an early-stage organelle within its photosynthetic haptophyte host, is among the most widespread marine nitrogen fixers in the ocean. However, the cellular mechanisms regulating nitrogen fixation and the global distribution of fixation rates remain poorly understood. By combining laboratory experiments with a cell-based metabolic model, we show how the UCYN-A/haptophyte complex remains active under low light and across a broad temperature range. The model predicts high cell-specific nitrogen fixation rates in the Atlantic and Indian Oceans but patchy activity in the Pacific Ocean. At high latitudes, fixation rates are primarily controlled by temperature and iron, whereas at low latitudes, iron and phosphate exert stronger regulation. By resolving the global distribution of UCYN-A/haptophyte cell–specific nitrogen fixation rates, our results provide a framework for quantifying the contribution of this association to the marine nitrogen cycle.",
       "article_type": "journal-article",
       "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:45Z"
+      "discovered_at": "2026-12-07T06:25:21Z"
+    },
+    {
+      "journal": "Joule",
+      "title": "Dual-precursor engineering enables ultrastable high-loading LiFe0.4Mn0.6PO4 cathodes through chemo-mechanical regulation",
+      "pub_date": "2026-12-04",
+      "doi": "10.1016/j.joule.2026.102754",
+      "url": "https://cell.com/joule/fulltext/S2542-4351(26)00438-1",
+      "abstract_url": "https://cell.com/joule/fulltext/S2542-4351(26)00438-1",
+      "pdf_url": null,
+      "is_open_access": false,
+      "authors": [
+        "Sicheng Niu, Lingfeng Li, Li Sheng, Canshang Liu, Yaqi Liu, Jianing Li, Tiantian Zhang, Sanxia Chen, Kunfang Wang, Weiwei Zhou, Xiaogang Wang, Caiwang Tan, Guanglei Cui, Yun Zheng, Jiujun Zhang, Xin Su"
+      ],
+      "abstract": "High-energy lithium-ion batteries need cathodes that combine high capacity, fast charging, and long-term stability. This work shows that carefully adding two complementary elements to LiFe0.4Mn0.6PO4 (LMFP) improves ion transport, strengthens the material’s structure, and enhances battery performance. The strategy provides a practical route to more durable and energy-dense LMFP cathodes for next-generation lithium-ion batteries.",
+      "article_type": null,
+      "published_online": "2026-12-04T00:00:00Z",
+      "discovered_at": "2026-12-07T06:24:31Z"
+    },
+    {
+      "journal": "Science Advances",
+      "title": "Aqueous anodic chemistry for alkaline vanadate redox flow batteries",
+      "pub_date": "2026-12-04",
+      "doi": "10.1126/sciadv.aei4547",
+      "url": "https://science.org/doi/abs/10.1126/sciadv.aei4547",
+      "abstract_url": "https://science.org/doi/abs/10.1126/sciadv.aei4547",
+      "pdf_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aei4547?download=true",
+      "is_open_access": true,
+      "authors": [
+        "Hongrun Jin, Wanhai Zhou, Chuankun Jia, Chao Ye, Xinran Li, Yanyan Zhang, Yutong Feng, Jinchi Li, Gaoyang Li, Zhihao Sun, Xiaoyu Yu, Junwei Zhang, Tengsheng Zhang, Shixiang Ding, Xia Wang, Lipeng Wang, Yucai Wu, Ningyu Wu, Hongpeng Li, Xin Liu, Chenyan Ma, Wei Li, Hong Jin Fan, Xiaodong Chen, Dongliang Chao, Dongyuan Zhao"
+      ],
+      "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
+      "article_type": null,
+      "published_online": "2026-12-04T08:00:00Z",
+      "discovered_at": "2026-12-07T06:24:29Z"
+    },
+    {
+      "journal": "Science Advances",
+      "title": "Interfacial engineering boosts ionic conductivity of biphasic polyelectrolyte elastomer by 5 × 105 times",
+      "pub_date": "2026-12-04",
+      "doi": "10.1126/sciadv.aei6092",
+      "url": "https://science.org/doi/abs/10.1126/sciadv.aei6092",
+      "abstract_url": "https://science.org/doi/abs/10.1126/sciadv.aei6092",
+      "pdf_url": null,
+      "is_open_access": true,
+      "authors": [
+        "Junli Shi, Xingxing Chen, Zhibin Li, Bojian Zhou, Jia Song, Yingkun Shi, Hanxin Wang, Chuan Fei Guo"
+      ],
+      "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
+      "article_type": null,
+      "published_online": "2026-12-04T08:00:00Z",
+      "discovered_at": "2026-12-07T06:24:29Z"
+    },
+    {
+      "journal": "Science Advances",
+      "title": "Nanosecond magnetic dynamics–enabled integration of neuron and dendrite functions in single VC-MTJ device for spiking neural networks",
+      "pub_date": "2026-12-04",
+      "doi": "10.1126/sciadv.aej3160",
+      "url": "https://science.org/doi/abs/10.1126/sciadv.aej3160",
+      "abstract_url": "https://science.org/doi/abs/10.1126/sciadv.aej3160",
+      "pdf_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aej3160?download=true",
+      "is_open_access": true,
+      "authors": [
+        "Puyang Huang, Qingyuan Shu, Hanyu Wang, Xinrui Wu, Zheng Zhu, Vinod Kurian Jacob, Yang Cheng, Di Wu, Sudhakar Pamarti, Shan X. Wang, Kang L. Wang"
+      ],
+      "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
+      "article_type": null,
+      "published_online": "2026-12-04T08:00:00Z",
+      "discovered_at": "2026-12-07T06:24:29Z"
+    },
+    {
+      "journal": "Science Advances",
+      "title": "Wind-driven abiotic piezocatalytic CO2 conversion on desert sands",
+      "pub_date": "2026-12-04",
+      "doi": "10.1126/sciadv.aem1977",
+      "url": "https://science.org/doi/abs/10.1126/sciadv.aem1977",
+      "abstract_url": "https://science.org/doi/abs/10.1126/sciadv.aem1977",
+      "pdf_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aem1977?download=true",
+      "is_open_access": true,
+      "authors": [
+        "Jiaqing He, Feng Gao, Wanting Bu, Xiaoci Liang, Mingge Jin, Chunzhen Yang, Chuan Liu, Yang Chai, Mengye Wang"
+      ],
+      "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
+      "article_type": null,
+      "published_online": "2026-12-04T08:00:00Z",
+      "discovered_at": "2026-12-07T06:24:29Z"
+    },
+    {
+      "journal": "Nature Communications",
+      "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+      "pub_date": "2026-12-05",
+      "doi": "10.1038/s41467-026-80486-9",
+      "url": "https://nature.com/articles/s41467-026-80486-9",
+      "abstract_url": "https://nature.com/articles/s41467-026-80486-9",
+      "pdf_url": null,
+      "is_open_access": true,
+      "authors": [
+        "Fan Bu",
+        "Ting Zhang",
+        "Wenbo Zhao",
+        "Yong Gao",
+        "Qiwen Wu",
+        "Jipeng Chen",
+        "Jingzhu Chen",
+        "Ru Shen",
+        "Cao Guan"
+      ],
+      "abstract": null,
+      "article_type": null,
+      "published_online": "2026-12-05T00:00:00Z",
+      "discovered_at": "2026-12-07T06:24:24Z"
+    },
+    {
+      "journal": "Nature Communications",
+      "title": "Voltage-regulated interfacial proton transfer orchestrates tandem nitrate reduction",
+      "pub_date": "2026-12-05",
+      "doi": "10.1038/s41467-026-79618-y",
+      "url": "https://nature.com/articles/s41467-026-79618-y",
+      "abstract_url": "https://nature.com/articles/s41467-026-79618-y",
+      "pdf_url": null,
+      "is_open_access": true,
+      "authors": [
+        "Mengxue Yang",
+        "Wenzhe Wang",
+        "Zhiyong Zhao",
+        "Shuai Yue",
+        "Weitao Liu",
+        "Pengfei Wang",
+        "Sihui Zhan"
+      ],
+      "abstract": null,
+      "article_type": null,
+      "published_online": "2026-12-05T00:00:00Z",
+      "discovered_at": "2026-12-07T06:24:24Z"
     },
     {
       "journal": "Nature Communications",
       "title": "Anion-regulated frameworks enable entropy engineering in sodium halide solid electrolytes",
       "pub_date": "2026-12-05",
       "doi": "10.1038/s41467-026-80213-4",
-      "url": "https://doi.org/10.1038/s41467-026-80213-4",
-      "abstract_url": "https://doi.org/10.1038/s41467-026-80213-4",
+      "url": "https://nature.com/articles/s41467-026-80213-4",
+      "abstract_url": "https://nature.com/articles/s41467-026-80213-4",
       "pdf_url": null,
-      "is_open_access": null,
+      "is_open_access": true,
       "authors": [
         "Zhi Liang Dong",
         "Zhimin Chen",
@@ -434,151 +464,9 @@
         "Yang Zhao"
       ],
       "abstract": null,
-      "article_type": "journal-article",
+      "article_type": null,
       "published_online": "2026-12-05T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:39Z"
-    },
-    {
-      "journal": "Nature Communications",
-      "title": "Voltage-regulated interfacial proton transfer orchestrates tandem nitrate reduction",
-      "pub_date": "2026-12-05",
-      "doi": "10.1038/s41467-026-79618-y",
-      "url": "https://doi.org/10.1038/s41467-026-79618-y",
-      "abstract_url": "https://doi.org/10.1038/s41467-026-79618-y",
-      "pdf_url": null,
-      "is_open_access": null,
-      "authors": [
-        "Mengxue Yang",
-        "Wenzhe Wang",
-        "Zhiyong Zhao",
-        "Shuai Yue",
-        "Weitao Liu",
-        "Pengfei Wang",
-        "Sihui Zhan"
-      ],
-      "abstract": null,
-      "article_type": "journal-article",
-      "published_online": "2026-12-05T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:39Z"
-    },
-    {
-      "journal": "Joule",
-      "title": "Dual-precursor engineering enables ultrastable high-loading LiFe0.4Mn0.6PO4 cathodes through chemo-mechanical regulation",
-      "pub_date": "2026-12-04",
-      "doi": "10.1016/j.joule.2026.102754",
-      "url": "https://cell.com/joule/fulltext/S2542-4351(26)00438-1",
-      "abstract_url": "https://cell.com/joule/fulltext/S2542-4351(26)00438-1",
-      "pdf_url": null,
-      "is_open_access": false,
-      "authors": [
-        "Sicheng Niu, Lingfeng Li, Li Sheng, Canshang Liu, Yaqi Liu, Jianing Li, Tiantian Zhang, Sanxia Chen, Kunfang Wang, Weiwei Zhou, Xiaogang Wang, Caiwang Tan, Guanglei Cui, Yun Zheng, Jiujun Zhang, Xin Su"
-      ],
-      "abstract": "High-energy lithium-ion batteries need cathodes that combine high capacity, fast charging, and long-term stability. This work shows that carefully adding two complementary elements to LiFe0.4Mn0.6PO4 (LMFP) improves ion transport, strengthens the material’s structure, and enhances battery performance. The strategy provides a practical route to more durable and energy-dense LMFP cathodes for next-generation lithium-ion batteries.",
-      "article_type": null,
-      "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:25Z"
-    },
-    {
-      "journal": "Joule",
-      "title": "Stacking faults formed by intercalating Co into CoO lattice enable ultra-stable multivalent metal-CO2 batteries",
-      "pub_date": "2026-12-03",
-      "doi": "10.1016/j.joule.2026.102748",
-      "url": "https://cell.com/joule/fulltext/S2542-4351(26)00432-0",
-      "abstract_url": "https://cell.com/joule/fulltext/S2542-4351(26)00432-0",
-      "pdf_url": null,
-      "is_open_access": false,
-      "authors": [
-        "Wenbo Liu, Ning Li, Lu Li, Fangxu Lin, Menggang Li, Guanghui Han, Yiyan Liu, Zongqiang Sun, Yang Hu, Yi Wei, Jihan Zhou, Fan Lv, Mingchuan Luo, Rui Xu, Jiantao Li, Xiaoxu Zhao, Shaojun Guo"
-      ],
-      "abstract": "Rechargeable metal-CO2 batteries can combine energy storage with CO2 utilization, but stable carbonate products often make the process difficult to reverse. Liu et al. show that stacking faults in a Co/CoO catalyst can redirect CO2 conversion toward more reversible oxalate chemistry. The defect-rich catalyst enables exceptionally durable Mg-CO2 batteries, demonstrating that deliberately engineered lattice imperfections can control reaction pathways and improve the longevity of metal-gas energy systems.",
-      "article_type": null,
-      "published_online": "2026-12-03T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:25Z"
-    },
-    {
-      "journal": "Science Advances",
-      "title": "Aqueous anodic chemistry for alkaline vanadate redox flow batteries",
-      "pub_date": "2026-12-04",
-      "doi": "10.1126/sciadv.aei4547",
-      "url": "https://science.org/doi/abs/10.1126/sciadv.aei4547",
-      "abstract_url": "https://science.org/doi/abs/10.1126/sciadv.aei4547",
-      "pdf_url": null,
-      "is_open_access": true,
-      "authors": [
-        "Hongrun Jin, Wanhai Zhou, Chuankun Jia, Chao Ye, Xinran Li, Yanyan Zhang, Yutong Feng, Jinchi Li, Gaoyang Li, Zhihao Sun, Xiaoyu Yu, Junwei Zhang, Tengsheng Zhang, Shixiang Ding, Xia Wang, Lipeng Wang, Yucai Wu, Ningyu Wu, Hongpeng Li, Xin Liu, Chenyan Ma, Wei Li, Hong Jin Fan, Xiaodong Chen, Dongliang Chao, Dongyuan Zhao"
-      ],
-      "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
-      "article_type": null,
-      "published_online": "2026-12-04T08:00:00Z",
-      "discovered_at": "2026-12-06T05:56:22Z"
-    },
-    {
-      "journal": "Science Advances",
-      "title": "Interfacial engineering boosts ionic conductivity of biphasic polyelectrolyte elastomer by 5 × 105 times",
-      "pub_date": "2026-12-04",
-      "doi": "10.1126/sciadv.aei6092",
-      "url": "https://science.org/doi/abs/10.1126/sciadv.aei6092",
-      "abstract_url": "https://science.org/doi/abs/10.1126/sciadv.aei6092",
-      "pdf_url": null,
-      "is_open_access": true,
-      "authors": [
-        "Junli Shi, Xingxing Chen, Zhibin Li, Bojian Zhou, Jia Song, Yingkun Shi, Hanxin Wang, Chuan Fei Guo"
-      ],
-      "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
-      "article_type": null,
-      "published_online": "2026-12-04T08:00:00Z",
-      "discovered_at": "2026-12-06T05:56:22Z"
-    },
-    {
-      "journal": "Science Advances",
-      "title": "Nanosecond magnetic dynamics–enabled integration of neuron and dendrite functions in single VC-MTJ device for spiking neural networks",
-      "pub_date": "2026-12-04",
-      "doi": "10.1126/sciadv.aej3160",
-      "url": "https://science.org/doi/abs/10.1126/sciadv.aej3160",
-      "abstract_url": "https://science.org/doi/abs/10.1126/sciadv.aej3160",
-      "pdf_url": null,
-      "is_open_access": true,
-      "authors": [
-        "Puyang Huang, Qingyuan Shu, Hanyu Wang, Xinrui Wu, Zheng Zhu, Vinod Kurian Jacob, Yang Cheng, Di Wu, Sudhakar Pamarti, Shan X. Wang, Kang L. Wang"
-      ],
-      "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
-      "article_type": null,
-      "published_online": "2026-12-04T08:00:00Z",
-      "discovered_at": "2026-12-06T05:56:22Z"
-    },
-    {
-      "journal": "Science Advances",
-      "title": "Wind-driven abiotic piezocatalytic CO2 conversion on desert sands",
-      "pub_date": "2026-12-04",
-      "doi": "10.1126/sciadv.aem1977",
-      "url": "https://science.org/doi/abs/10.1126/sciadv.aem1977",
-      "abstract_url": "https://science.org/doi/abs/10.1126/sciadv.aem1977",
-      "pdf_url": null,
-      "is_open_access": true,
-      "authors": [
-        "Jiaqing He, Feng Gao, Wanting Bu, Xiaoci Liang, Mingge Jin, Chunzhen Yang, Chuan Liu, Yang Chai, Mengye Wang"
-      ],
-      "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
-      "article_type": null,
-      "published_online": "2026-12-04T08:00:00Z",
-      "discovered_at": "2026-12-06T05:56:22Z"
-    },
-    {
-      "journal": "Science",
-      "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
-      "pub_date": "2026-12-03",
-      "doi": "10.1126/science.aei8355",
-      "url": "https://science.org/doi/abs/10.1126/science.aei8355",
-      "abstract_url": "https://science.org/doi/abs/10.1126/science.aei8355",
-      "pdf_url": null,
-      "is_open_access": false,
-      "authors": [
-        "Xudong Wang, Byungwook Kang, Chanwoong Park, Diancheng Chen, Zhiwei Fang, Zhe Huang, Shiqi Liu, Sheng Xu, Hanjun Wang, Xu Chen, Mingdeng Wei, Yuxin Tang, Haijun Yu, Yang Sun, Haoshen Zhou, Kisuk Kang, Songyan Bai"
-      ],
-      "abstract": "Science, Volume 394, Issue 6828, Page 1146-1151, December 2026.",
-      "article_type": null,
-      "published_online": "2026-12-03T07:00:04Z",
-      "discovered_at": "2026-12-06T05:56:21Z"
+      "discovered_at": "2026-12-07T06:24:24Z"
     },
     {
       "journal": "Nature Communications",
@@ -587,7 +475,7 @@
       "doi": "10.1038/s41467-026-79864-0",
       "url": "https://nature.com/articles/s41467-026-79864-0",
       "abstract_url": "https://nature.com/articles/s41467-026-79864-0",
-      "pdf_url": null,
+      "pdf_url": "https://www.nature.com/articles/s41467-026-79864-0_reference.pdf",
       "is_open_access": true,
       "authors": [
         "Peiying Li",
@@ -601,143 +489,7 @@
       "abstract": null,
       "article_type": null,
       "published_online": "2026-12-04T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:17Z"
-    },
-    {
-      "journal": "Nature Communications",
-      "title": "Author Correction: Temperature adaptive self-regenerating ionic thermoelectric cycles for time domain thermal energy harvesting",
-      "pub_date": "2026-12-03",
-      "doi": "10.1038/s41467-026-79732-x",
-      "url": "https://nature.com/articles/s41467-026-79732-x",
-      "abstract_url": "https://nature.com/articles/s41467-026-79732-x",
-      "pdf_url": "https://www.nature.com/articles/s41467-026-79732-x.pdf",
-      "is_open_access": true,
-      "authors": [
-        "Qikai Li",
-        "Mao Yu",
-        "Chunlin Pang",
-        "Xinya Wu",
-        "Shuaihua Wang",
-        "Huan Li",
-        "Yupeng Wang",
-        "Weishu Liu",
-        "Shien-Ping Feng"
-      ],
-      "abstract": null,
-      "article_type": null,
-      "published_online": "2026-12-03T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:17Z"
-    },
-    {
-      "journal": "Nature Communications",
-      "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
-      "pub_date": "2026-12-05",
-      "doi": "10.1038/s41467-026-80486-9",
-      "url": "https://nature.com/articles/s41467-026-80486-9",
-      "abstract_url": "https://nature.com/articles/s41467-026-80486-9",
-      "pdf_url": null,
-      "is_open_access": null,
-      "authors": [
-        "Fan Bu",
-        "Ting Zhang",
-        "Wenbo Zhao",
-        "Yong Gao",
-        "Qiwen Wu",
-        "Jipeng Chen",
-        "Jingzhu Chen",
-        "Ru Shen",
-        "Cao Guan"
-      ],
-      "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80486-9 Low-temperature Zn-ion batteries are limited by corrosion and uneven Zn deposition. Here, authors develop a raw lacquer-derived interface that implements a molecular sieving effect, enabling stable and high-rate Zn-ion battery operation at −50 °C.",
-      "article_type": null,
-      "published_online": "2026-12-05T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:16Z"
-    },
-    {
-      "journal": "Nature Communications",
-      "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
-      "pub_date": "2026-12-05",
-      "doi": "10.1038/s41467-026-80175-7",
-      "url": "https://nature.com/articles/s41467-026-80175-7",
-      "abstract_url": "https://nature.com/articles/s41467-026-80175-7",
-      "pdf_url": null,
-      "is_open_access": null,
-      "authors": [
-        "Li Shao",
-        "Qitong Ye",
-        "Tongzhou Wang",
-        "Xiaokun Sheng",
-        "Yipu Liu",
-        "Lei Shi",
-        "Jihong Li",
-        "Xiaopeng Han",
-        "Yida Deng"
-      ],
-      "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80175-7 Seawater electrolysis is limited by slow oxygen evolution and chloride corrosion. Here, the authors report a spin-state engineering strategy in cobalt oxides that suppresses chloride adsorption, enabling efficient and durable seawater electrolysis.",
-      "article_type": null,
-      "published_online": "2026-12-05T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:16Z"
-    },
-    {
-      "journal": "Nature Materials",
-      "title": "Programmable assembly of living materials via microbial consortia",
-      "pub_date": "2026-12-03",
-      "doi": "10.1038/s41563-026-02810-4",
-      "url": "https://nature.com/articles/s41563-026-02810-4",
-      "abstract_url": "https://nature.com/articles/s41563-026-02810-4",
-      "pdf_url": null,
-      "is_open_access": false,
-      "authors": [
-        "Lin Wang",
-        "Yanjing Wang",
-        "Qiulin Wang",
-        "Liman Ding",
-        "Jing Sun",
-        "Jiaqi Chen",
-        "Runtao Zhu",
-        "Jiaxin Tang",
-        "Jiangfeng Chen",
-        "Yunquan Lan",
-        "Suize Yu",
-        "Tiankuo Wang",
-        "Xiao Yi",
-        "Yuefeng Guan",
-        "Ye Chen",
-        "Xin Wang",
-        "Zhuojun Dai"
-      ],
-      "abstract": "Nature Materials, Published online: 03 December 2026; doi:10.1038/s41563-026-02810-4 Microbial consortia encapsulated in stimulus-responsive polysaccharides form discrete niches that, through their own metabolism, fuse into compartmentalized yet interconnected living materials. These materials support patterning, communication and division of labour, and serve as automated evolutionary platforms or as living seed coatings that aid plant bioremediation and nitrogen fixation.",
-      "article_type": null,
-      "published_online": "2026-12-03T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:13Z"
-    },
-    {
-      "journal": "Nature Energy",
-      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
-      "pub_date": "2026-12-03",
-      "doi": "10.1038/s41560-026-02168-6",
-      "url": "https://nature.com/articles/s41560-026-02168-6",
-      "abstract_url": "https://nature.com/articles/s41560-026-02168-6",
-      "pdf_url": "https://www.nature.com/articles/s41560-026-02168-6.pdf",
-      "is_open_access": true,
-      "authors": [
-        "Seung Woo Nam",
-        "Yejin Shim",
-        "Dongkyu Lee",
-        "Geung-Jong Lee",
-        "Jeyun Yeom",
-        "Eunhyuk Choi",
-        "Jeong A. Gu",
-        "KyungSu Kim",
-        "Junho Song",
-        "Seung Ho Choi",
-        "Woosuk Cho",
-        "Dong-Joo Yoo"
-      ],
-      "abstract": "Nature Energy, Published online: 03 December 2026; doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite electrodes with active-material fractions exceeding 90 wt%.",
-      "article_type": null,
-      "published_online": "2026-12-03T00:00:00Z",
-      "discovered_at": "2026-12-06T05:56:12Z"
+      "discovered_at": "2026-12-07T06:24:24Z"
     }
   ]
 }
