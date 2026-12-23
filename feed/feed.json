@@ -1,13 +1,121 @@
 {
-  "feed_date": "2026-12-22",
-  "generated_at": "2026-12-22T05:42:16.557528+00:00",
+  "feed_date": "2026-12-23",
+  "generated_at": "2026-12-23T04:55:46.329536+00:00",
   "window_days": 3,
-  "count": 17,
+  "count": 27,
   "papers": [
+    {
+      "journal": "Energy & Environmental Science",
+      "title": "Dynamic thermal asymmetry for rapid and homogeneous electrolyte infiltration in lithium-ion batteries",
+      "pub_date": "2026-12-22",
+      "doi": "10.1039/d6ee05704g",
+      "url": "https://doi.org/10.1039/d6ee05704g",
+      "abstract_url": "https://doi.org/10.1039/d6ee05704g",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Yuejiu Zheng",
+        "Kunjie Lu",
+        "Shiying Li",
+        "Rui Mu",
+        "Fei Chen",
+        "Yuedong Sun",
+        "Dongxu Guo",
+        "Tianxin Chen",
+        "Suran Li",
+        "Zihan Zhou",
+        "Xuebing Han",
+        "Minggao Ouyang"
+      ],
+      "abstract": "Asymmetric pulsed heating applies a periodic one-sided thermal field after electrolyte injection, shortening wetting from 24 h to 4 h in pouch cells and halving it in 91.5 Ah and 104 Ah prismatic cells.",
+      "article_type": "journal-article",
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:55:24Z"
+    },
+    {
+      "journal": "JACS",
+      "title": "Revealing Phase-Controlled Surface Structure in PtNi Nanocatalysts via In Situ Gas-Cell Transmission Electron Microscopy",
+      "pub_date": "2026-12-22",
+      "doi": "10.1021/jacs.6c19877",
+      "url": "https://doi.org/10.1021/jacs.6c19877",
+      "abstract_url": "https://doi.org/10.1021/jacs.6c19877",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Yuhan Wang",
+        "Shiyu Zhen",
+        "Jianxiong Zhao",
+        "Xiaohang Sun",
+        "Shuairen Qian",
+        "Mengshu Ge",
+        "Yue Pan",
+        "Yangfan Li",
+        "Yi Cheng",
+        "Peng Wang",
+        "Zhen Chen",
+        "Xiaozhi Liu",
+        "Dan Zhou",
+        "Binhang Yan",
+        "Liang Zhang",
+        "Dong Su"
+      ],
+      "abstract": "Abstract The rational design of catalysts capable of efficiently utilizing CO2 is critical for sustainable chemical processes. The Superdry reforming of methane (Super-DRM), which couples dry reforming of methane (DRM) with the reverse water-gas shift (RWGS) reactions, offers a promising route to maximize CO2 conversion. Modulating the crystal phase of nanocatalysts offers a powerful strategy to enhance catalytic performance, yet the relationship between bulk phase and catalytic behavior remains poorly understood. A significant obstacle in resolving this issue is obtaining atomic-level insights into the surface structure of phase-controlled catalysts under reaction conditions. In this study, we employ in situ gas-cell transmission electron microscopy to investigate the surface structure of faceted PtNi nanoparticles during Super-DRM at a moderate temperature (550 °C). Atomic-resolution in situ observations reveal that the reaction environment induces pronounced nickel segregation and subsequent coke formation on the surface of disordered A1-PtNi nanoparticles. In contrast, the ordered L10 phase exhibits remarkable resistance to such segregation on its {111} facets. This structural rigidity effectively suppresses coke formation and reduces the apparent CH4 activation energy by ∼27 kJ/mol compared to the disordered phase. Complemented by in situ spectroscopy and density functional theory (DFT) calculations, our findings demonstrate that the bulk crystal ordering acts as an anchor for surface structures, governing the catalytic behaviors. This study unveils a direct atomic-level link between crystal ordering, surface reconstruction, and catalytic performance, offering valuable design principles for robust intermetallic catalysts in CO2 utilization.",
+      "article_type": "journal-article",
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:55:15Z"
+    },
+    {
+      "journal": "JACS",
+      "title": "Machine-Learning-Guided Discovery of Topological Electrocatalysts via Complementary Geometric and Electronic Descriptors",
+      "pub_date": "2026-12-22",
+      "doi": "10.1021/jacs.6c14801",
+      "url": "https://doi.org/10.1021/jacs.6c14801",
+      "abstract_url": "https://doi.org/10.1021/jacs.6c14801",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Jie Zhan",
+        "Dandan Ma",
+        "Shenyue Li",
+        "Haotian Song",
+        "Cancan Huang",
+        "Juntao Huo",
+        "Peitao Liu",
+        "Xing-Qiu Chen",
+        "Guowei Li",
+        "Yan Sun"
+      ],
+      "abstract": "Abstract Identifying active sites and understanding their intrinsic activity are central challenges in electrocatalysis. Topological catalysis links catalytic behavior to surface electronic states, but their thermodynamic contribution to activity remains unclear. Here, we combine high-throughput first-principles calculations with machine learning to establish a unified descriptor framework for hydrogen evolution reaction (HER) catalysis in topological materials. Starting from 8889 topological materials from the topological materials database, we identify 45 highly efficient HER catalysts with a magnitude of hydrogen adsorption Gibbs free energy (ΔGH*) less than 0.1 eV, including 11 noble-metal-free materials. Based on this data set, machine learning reveals a strong and significant single-exponential saturation correlation between surface energy and HER activity, outperforming conventional electronic descriptors alone across diverse systems. Another important finding is that the combination of the d-band with the topological energy window exhibits a quasi-linear relationship with ΔGH*. According to the results in this work, catalytic activity in topological materials can be understood through two complementary channels, a geometric–thermodynamic contribution captured by surface energy and an electronic contribution described by the d-band center and topological energy window. Experimental studies on PtMo-based intermetallics further support this framework, which provides a general strategy for understanding and designing efficient catalysts in complex material spaces.",
+      "article_type": "journal-article",
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:55:15Z"
+    },
+    {
+      "journal": "JACS",
+      "title": "Intrinsic Surface Stratification Enables Reconstruction-Mediated Sulfur Reduction on High-Entropy MXenes",
+      "pub_date": "2026-12-22",
+      "doi": "10.1021/jacs.6c23527",
+      "url": "https://doi.org/10.1021/jacs.6c23527",
+      "abstract_url": "https://doi.org/10.1021/jacs.6c23527",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Junwei Sun",
+        "Chao Hu",
+        "Rui Yu",
+        "Dominik Legut",
+        "Joseph S. Francisco",
+        "Ruifeng Zhang"
+      ],
+      "abstract": "Abstract Understanding the sluggish multistep conversion of lithium polysulfides requires resolving how complex reaction pathways and heterogeneous catalytic sites jointly determine the dominant reaction bottleneck. Herein, we develop an integrated computational framework that combines comprehensive reaction-network analysis with machine-learning-assisted catalyst screening to systematically evaluate Li2S4-to-Li2S conversion and elucidate the local structural origin of catalytic activity on TiVNbMo-based high-entropy MXenes. Systematic enumeration of 158 reaction pathways involving nine intermediates reveals that this conversion is predominantly limited by chemical bond cleavage and reorganization rather than by the conventionally emphasized electrochemical lithiation steps, with the decomposition of Li3S2 into LiS and Li2S emerging as the prevalent thermodynamic bottleneck. Topological and orbital analyses further show that the alleviation of this bottleneck at thermodynamically favorable sites originates from element-dependent surface stratification of the high-entropy surface metal layer, whereby near-surface Ti/Nb atoms undergo adsorbate-induced pull-out to form protruding metal–sulfur motifs that preferentially stabilize the LiS and Li2S intermediates, thereby reducing the free-energy change for Li3S2 decomposition. Notably, this stratification persists across all 126 equiatomic combinations of the nine experimentally incorporated transition metals. This mechanistic relationship enables the limiting free-energy change to be predicted from the adsorption energies of Li3S2 and its two decomposition products, yielding an R2 of 0.94. Integrating this physically interpretable descriptor with machine-learning-accelerated adsorption prediction enables multiobjective screening of 3840 catalytic sites and identifies eight high-priority candidates that are prospectively validated by independent first-principles calculations, demonstrating the utility of the framework for catalyst screening. These findings provide a mechanistic foundation for the rational design of high-entropy MXene catalysts for efficient sulfur reduction.",
+      "article_type": "journal-article",
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:55:15Z"
+    },
     {
       "journal": "JACS",
       "title": "Elucidating Moist Air-Induced Degradation of Sodium Iron Sulfate Cathode for Sodium-Ion Batteries",
-      "pub_date": "2026-12-22",
+      "pub_date": "2026-12-21",
       "doi": "10.1021/jacs.6c22322",
       "url": "https://doi.org/10.1021/jacs.6c22322",
       "abstract_url": "https://doi.org/10.1021/jacs.6c22322",
@@ -29,8 +137,142 @@
       ],
       "abstract": "Abstract Moisture sensitivity severely limits the processing and practical deployment of alluaudite sodium iron sulfate cathode, yet how interfacial hydration evolves into irreversible structural failure remains poorly understood. Here, we elucidate how interfacial hydration initiates and drives the structural degradation of Na2+2δFe2−δ(SO4)3 (NFS) cathode. Atmosphere-decoupling experiments identify H2O, rather than O2 or CO2, as the dominant degradation trigger. Time-resolved structural characterization and atomistic simulations reveal that interfacial hydration initially perturbs the local Na coordination environment near the surface, induces rearrangement of the Na sublattice, and is accompanied by a progressive loss of local Fe–O coordination order. As hydration proceeds, these localized perturbations further trigger Na/Fe redistribution and multiphase reconstruction, leading to the formation of Na2Fe(SO4)2·4H2O, Na6Fe(SO4)4, and related products. The resulting multiphase structure and interfacial disorder jointly impede ionic and electronic transport, ultimately leading to irreversible structural and electrochemical degradation. These results suggest that stabilizing the hydration-sensitive near-surface coordination environment could interrupt degradation at its origin. We therefore use redox-inactive Zn2+ as an isovalent Fe-site modifier and introduce it preferentially into this region by ion exchange, establishing a surface-enriched compositional gradient while largely preserving the Fe-redox-active bulk framework. The Zn gradient regulates localized interfacial hydration, suppresses multiphase reconstruction, and markedly enhances electrochemical durability, enabling 86.6% capacity retention after 4000 cycles at 5 C and preserving the alluaudite phase after 96 h, even at 60% relative humidity. These findings show that selectively stabilizing the regions where moisture-induced degradation originates offers an effective strategy for improving the environmental stability of polyanionic electrodes.",
       "article_type": "journal-article",
+      "published_online": "2026-12-21T00:00:00Z",
+      "discovered_at": "2026-12-23T04:55:15Z"
+    },
+    {
+      "journal": "JACS",
+      "title": "Photochemical Carbamate Scission Expands the CO-Release Paradigm in Metal-Based PhotoCORMs through Single-Trigger Multi-Output Activation",
+      "pub_date": "2026-12-22",
+      "doi": "10.1021/jacs.6c18938",
+      "url": "https://doi.org/10.1021/jacs.6c18938",
+      "abstract_url": "https://doi.org/10.1021/jacs.6c18938",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Rakesh Halder",
+        "Shamik Chanda",
+        "Manisha Rathore",
+        "Sayar Ghosh",
+        "Joshua Stephen Kingsly",
+        "Simone Giovannuzzi",
+        "Subhendu Karmakar",
+        "Goutam Sahoo",
+        "Shilpendu Ghosh",
+        "Gendan Lal",
+        "Aniruddha Das",
+        "Claudiu T. Supuran",
+        "Rajdeep Guha",
+        "Rahul Das",
+        "Sandeep Singh",
+        "Sangita Sen",
+        "Arindam Mukherjee"
+      ],
+      "abstract": "Abstract Metal-based photoCORMs (photoactivatable carbon monoxide-releasing molecules) have traditionally relied on photolabile M–CO bonds, constraining modular design to integrate additional functions within a single molecular architecture. Here we introduce a design principle in which CO generation is encoded within a photolabile carbamate rather than a metal-bound carbonyl ligand. Importantly, this redirects the conventional decarboxylative fate of carbamates, which typically yields CO2, toward visible-light-triggered CO generation. In this design, the carbamate nitrogen is bound to the photoexcitable dye, while the carbamate oxygen is coordinated to the metal center, creating a defined −N–C(═O)–O– linkage that electronically connects chromophore excitation to metal activation. As a proof of concept, we constructed a fluorogenic, CA-IX-targeted Pt(IV) complex in which a napthalimide chromophore is linked to the metal center through the carbamate CO-releasing module. Photoexcitation initiates a multioutput cascade comprising carbamate scission with CO release, water-dependent hydroxyl-radical formation, liberation of the fluorogenic CA-IX-targeting ligand, and subsequent Pt(IV)-to-Pt(II) reduction to generate oxaliplatin as established by ESI-MS and 195Pt NMR. CO formation was verified by independent gas chromatographic, spectroscopic, and intracellular measurements, while complementary analytical and mechanistic studies established ligand release, Pt speciation, and radical intermediates. The lead complex Pt2 remained resistant to ascorbate and glutathione mediated reduction in the dark, separating photoactivation from nonspecific Pt(IV) reduction. In cells, these coupled outputs were accompanied by organelle-associated oxidative perturbation and predominantly apoptotic cell death. Together, these results establish photochemical carbamate scission as a tunable strategy for coupling CO generation with complementary molecular functions, shifting metal-based photoCORM design beyond metal–carbonyl photolysis toward multioutput photoactivation.",
+      "article_type": "journal-article",
       "published_online": "2026-12-22T00:00:00Z",
-      "discovered_at": "2026-12-22T05:41:47Z"
+      "discovered_at": "2026-12-23T04:55:15Z"
+    },
+    {
+      "journal": "JACS",
+      "title": "Dynamic Janus Network Stabilizes Electrode/Electrolyte Interfaces for Highly Durable Aqueous Zinc-Ion Batteries",
+      "pub_date": "2026-12-22",
+      "doi": "10.1021/jacs.6c24694",
+      "url": "https://doi.org/10.1021/jacs.6c24694",
+      "abstract_url": "https://doi.org/10.1021/jacs.6c24694",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Zimin Yang",
+        "Siting Deng",
+        "Jianwei Li",
+        "Zhufeng Hou",
+        "Yilun Sun",
+        "Han Xiao",
+        "Chunsen Li",
+        "Haobo Dong",
+        "Pengyang Hu",
+        "Huanxin Li",
+        "Guanjie He",
+        "Zhengxiao Guo",
+        "Guoliang Chai"
+      ],
+      "abstract": "Abstract Rechargeable aqueous zinc-ion batteries are considered one of the most promising candidates for large-scale energy storage applications due to their high safety, cost-effectiveness, and environmental friendliness. Whereas zinc anodes in half-cells routinely demonstrate cyclic stability exceeding 4,000 h, full cells rarely reach 1,000 h due to interfacial instability arising from byproduct accumulation and irreversible cathode dissolution. Here, an amphiphilic zwitterion-based dynamic Janus network is introduced via molecular self-assembly of n-dodecylphosphocholine (DPC) to simultaneously stabilize both electrodes and thus enhance overall battery performance. The Janus network features two “faces” (surfaces)-a hydrophobic face that repels water to inhibit byproduct formation, and a hydrophilic zwitterionic face that adsorbs on both electrodes to enrich Zn2+ and trifluoromethanesulfonate anions-thereby establishing Zn2+ migration channels for reversible charge/discharge. Notably, the dynamic network layer spontaneously strips passivating byproducts and reactivates isolated “dead” zinc on the anode, delivering a recovered Coulombic efficiency exceeding 100%. This enables Zn||VO2 full cells to achieve a record-breaking cyclability over 7,000 h (∼10 months) with almost 100% capacity retention. The practicality is further validated by 6 Ah-level pouch cells, demonstrating that dynamic interface design is key to resolving electrode performance mismatches, paving the way toward large-scale aqueous zinc-ion battery applications.",
+      "article_type": "journal-article",
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:55:15Z"
+    },
+    {
+      "journal": "JACS",
+      "title": "Direct Observation of Ag-Regulated CH <i>x</i> –CO Coupling toward Oxygenate Formation in CO2 Electroreduction",
+      "pub_date": "2026-12-22",
+      "doi": "10.1021/jacs.6c16175",
+      "url": "https://doi.org/10.1021/jacs.6c16175",
+      "abstract_url": "https://doi.org/10.1021/jacs.6c16175",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Nan Fang",
+        "Ze-Tong Jia",
+        "Hai-Ting Zhao",
+        "Jia-Feng Du",
+        "Meng-Jia Li",
+        "Tao Wang",
+        "Zhi-You Zhou",
+        "Jin-Yu Ye",
+        "Shi-Gang Sun"
+      ],
+      "abstract": "Abstract Electrochemical CO2 reduction on Cu catalysts offers a promising strategy for producing multicarbon oxygenates, yet the elementary C–C coupling pathways governing oxygenate formation remain elusive. Here, we construct an Ag-modified Cu interface as a model platform to elucidate how interfacial regulation influences C–C bond formation during CO2 electroreduction. In-situ attenuated total reflectance surface-enhanced infrared absorption spectroscopy (ATR-SEIRAS), combined with isotope-labeling experiments, reveals the potential-dependent evolution of CO-derived and hydrogenated carbon intermediates at the Ag–Cu interface. The incorporation of Ag reorganizes the local intermediate environment by redistributing adsorbed CO toward Cu terrace sites and creates an interfacial configuration favorable for CHx-CO coupling, leading to enhanced multicarbon oxygenate formation. Density functional theory calculations and ab initio molecular dynamics simulations further indicate that Ag lowers the kinetic barrier for this coupling pathway through electronic and geometric modulation of neighboring Cu sites, while the *CO-*CO coupling barrier remains essentially unchanged. These findings reveal that Ag serves as more than a CO-generating promoter by controlling reactive intermediate organization and provide mechanistic insights into steering C–C coupling pathways for selective CO2 electroreduction.",
+      "article_type": "journal-article",
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:55:15Z"
+    },
+    {
+      "journal": "JACS",
+      "title": "Potential-Responsive Electric Double Layers through Coupled Ion Transport and Interfacial Organization in Lithium–Metal Batteries",
+      "pub_date": "2026-12-22",
+      "doi": "10.1021/jacs.6c17573",
+      "url": "https://doi.org/10.1021/jacs.6c17573",
+      "abstract_url": "https://doi.org/10.1021/jacs.6c17573",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Yifeng An",
+        "Chi Fang",
+        "Wenchao Hu",
+        "Hsingkai Chu",
+        "Zhenrong Mai",
+        "Yang Yang",
+        "Weiheng Xu",
+        "Jiaxin Zheng",
+        "Chang-Xin Zhao",
+        "Yatao Liu",
+        "Ruqiang Zou"
+      ],
+      "abstract": "Abstract The pursuit of high-energy-density batteries requires coupling lithium metal with high-voltage positive electrodes, yet their strongly reducing and oxidizing interfaces impose conflicting requirements on electrolyte chemistry. In conventional carbonate electrolytes, passive ion redistribution during electrode polarization can leave the electric double layer (EDL) dominated by solvent and progressively depleted of interphase-forming anions, thereby favoring unstable solvent-derived interphases. Here, we use the multivalent Lewis-acidic In3+ as a multiscale EDL regulator to convert this passive response into a potential-responsive, multiscale anionic interfacial reconstruction. Preferential interfacial accumulation of the multiscale EDL regulator promotes functional-anion organization within the compact region, whereas In3+-induced partial ring-opening polymerization of propylene carbonate restricts long-range free-anion migration while preserving Li+-coupled transport through the diffuse region. The coordinated regulation of compact-region adsorption and diffuse-region transport establishes an EDL that reversibly reconstructs with electrode polarization while sustaining anionic availability near the reaction interface. The resulting EDL chemistry forms an inorganic-rich solid–electrolyte interphase on the lithium metal electrode. Consequently, the Coulombic efficiency of lithium plating/stripping increases from 76.4% to 99.1%, while 4.2 Ah Li||NCM92 pouch cells deliver an energy density of 511.5 Wh kg–1. This work establishes the coupling of potential-responsive compact-region adsorption and diffuse-region ion transport as an EDL-design principle for high-energy lithium–metal batteries.",
+      "article_type": "journal-article",
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:55:15Z"
+    },
+    {
+      "journal": "JACS",
+      "title": "Engineering Reaction-Derived Cathode Interphases for Thermally Resilient Sodium–Sulfur Batteries",
+      "pub_date": "2026-12-22",
+      "doi": "10.1021/jacs.6c17796",
+      "url": "https://doi.org/10.1021/jacs.6c17796",
+      "abstract_url": "https://doi.org/10.1021/jacs.6c17796",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Tianxing Lai",
+        "Biyu Jin",
+        "Andrei Dolocan",
+        "Arumugam Manthiram"
+      ],
+      "abstract": "Abstract The cathode-electrolyte interphase (CEI) is critical for reducing parasitic side reactions in advanced battery systems. However, constructing a robust CEI under elevated thermal stress remains a formidable challenge. This is particularly acute in sodium–sulfur batteries due to severe temperature-accelerated polysulfide dissolution. Here, we harness the inherent reactivity of polysulfides with electrophilic electrolyte molecules to generate in situ a thermally stable CEI. We reveal that the molecular structure of these additives dictates both the reaction kinetics and pathways, which in turn govern the structural and thermal stability of the resulting interphase. Through a kinetically slower, but multipathway, reaction incorporating both nucleophilic ring-opening and radical-driven double-bond polymerization, our engineered electrolyte generates a thin and organic-dominated CEI layer. This polymeric network provides exceptional spatial confinement of polysulfides without sacrificing facile Na+ transport kinetics. As a result, the reaction-driven interphase surpasses traditional inorganic-rich passivation, enabling highly reversible, long-term cycling at temperatures up to 60 °C and effectively mitigating self-discharge during extensive calendar aging at 45 °C. Integrating machine-learning-guided molecular design with macroscopic battery performance, this work provides a transformative blueprint for stabilizing thermally resilient conversion-type batteries.",
+      "article_type": "journal-article",
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:55:15Z"
     },
     {
       "journal": "JACS",
@@ -56,7 +298,7 @@
       "abstract": "Abstract Selective electroreduction of nitric oxide (NO) into hydroxylamine (NH2OH) provides an attractive route to couple NO removal with value-added nitrogen utilization. Unfortunately, the over-reduction pathways induced by uncontrolled adsorption remain formidable challenges for transition-metal catalysts. Herein, we report a ligand-modified cobalt(II) phthalocyanine (CoPc) platform that enables precise regulation of NO adsorption and reaction selectivity. By tuning peripheral functional groups (−COOH, −NH2, and −H), we systematically modulated the electronic structure of Co centers without altering the coordination geometry. Experimental investigation revealed that −COOH functionalization weakened NO binding, suppressing N–O cleavage and deep protonation pathways. As a result, a faradaic efficiency (FE) for NH2OH of 98.3% was achieved at −0.5 V versus reversible hydrogen electrode with the feeding gas of 5 vol % NO. Mechanistic studies depicted that the modification of −COOH lowers the d-band center of Co sites and weakens Co–NO frontier orbital alignment, thereby favoring selective NH2OH formation. When directly fed with simulated flue gas containing only 1000 ppm NO, −COOH-modified CoPc retained an FE for NH2OH of 68.9%. This work establishes a ligand-mediated electronic structure modulation strategy for selective NO electroreduction and highlights its potential for value-added conversion of dilute NO in flue gas.",
       "article_type": "journal-article",
       "published_online": "2026-12-22T00:00:00Z",
-      "discovered_at": "2026-12-22T05:41:47Z"
+      "discovered_at": "2026-12-23T04:55:15Z"
     },
     {
       "journal": "JACS",
@@ -65,8 +307,8 @@
       "doi": "10.1021/jacs.6c18275",
       "url": "https://doi.org/10.1021/jacs.6c18275",
       "abstract_url": "https://doi.org/10.1021/jacs.6c18275",
-      "pdf_url": null,
-      "is_open_access": null,
+      "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15002581/v2",
+      "is_open_access": true,
       "authors": [
         "Qiucheng Xu",
         "Junwu Chen",
@@ -79,7 +321,7 @@
       "abstract": "Abstract Electrochemical devices such as electrolyzers are central to a sustainable, electrified future, and the ability to predict device-level stability from early stage operation can substantially accelerate technology development. Data-driven stability forecasting offers a promising route toward this goal but remains challenged by the complexity of dynamic electrochemical systems and the limited availability of high-quality training data. Here, we develop ElectroTS, a data-driven electrolysis prognostic framework that integrates data-adaptive rectification with temporal sequence modeling to enable robust prediction of lifetime, degradation rates, and uncertainty in electrolytic systems. We first construct well-structured stability data sets for anion-exchange membrane water electrolysis (AEMWE) and CO2 solid oxide electrolyzer cells (SOEC), explicitly designed for long-horizon forecasting. Using only early stage operating data, ElectroTS enables forecasting over operating durations exceeding 10-fold the input window and beyond 1,000 h, providing actionable guidance for rapid screening of materials and operating conditions. Moreover, few-shot transfer learning enables efficient cross-platform generalization, as demonstrated across low-temperature aqueous and high-temperature solid-state electrolysis systems. This work establishes a generalizable, long-horizon forecasting framework for data-driven stability prediction across electrochemical energy technologies.",
       "article_type": "journal-article",
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:41:47Z"
+      "discovered_at": "2026-12-23T04:55:15Z"
     },
     {
       "journal": "JACS",
@@ -89,7 +331,7 @@
       "url": "https://doi.org/10.1021/jacs.6c24061",
       "abstract_url": "https://doi.org/10.1021/jacs.6c24061",
       "pdf_url": null,
-      "is_open_access": null,
+      "is_open_access": false,
       "authors": [
         "Chenchen Li",
         "Jialin Miao",
@@ -108,7 +350,7 @@
       "abstract": "Abstract The electrosynthesis of high value-added organic molecules remains fundamentally challenged due to the unfavorable reactant adsorption configuration and competitive overoxidation on conventional electrocatalysts. Herein, we report a rationally designed two-dimensional metastable trigonal phase platinum(IV)-copper(II) bimetallic oxide (Tri-PtCuO3) (space group: P-3m1 (164)), consisting of edge-sharing [PtO6] and [CuO6] octahedral architectures for the selective electroconversion of benzyl alcohol (BA). Detailed kinetic studies reveal that the O–H bond cleavage in BA is the rate-determining step over Tri-PtCuO3, and the key oxygen-centered radical intermediates (Ph–CH2O·) are validated by high-resolution mass spectrometry (HR-MS). For comparison, the stable phase PtO2 (α-PtO2) proceeds through the cleavage of the C–H bond in BA to generate a carbon-centered radical (Ph–C·H–OH). Density functional theory (DFT) calculations elucidate a critical transition from the planar adsorption on α-PtO2 to the σ-hydroxyl adsorption on Tri-PtCuO3, which facilitates the proton-coupled electron transfer (PCET) kinetics and suppresses aldehyde overoxidation. When employing 0.5 M H2SO4 as the electrolyte, the Tri-PtCuO3 electrocatalyst delivers 98.2% BA conversion with 96.0% benzaldehyde (BAD) selectivity. Additionally, such a system also exhibits broad substrate compatibility, efficiently converting 25 kinds of aromatic alcohols to the corresponding aldehydes with high to excellent yields. Our research establishes metastable-phase engineering as a new paradigm for manipulating adsorption configurations in highly selective electrocatalytic reactions.",
       "article_type": "journal-article",
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:41:47Z"
+      "discovered_at": "2026-12-23T04:55:15Z"
     },
     {
       "journal": "JACS",
@@ -118,7 +360,7 @@
       "url": "https://doi.org/10.1021/jacs.6c20135",
       "abstract_url": "https://doi.org/10.1021/jacs.6c20135",
       "pdf_url": null,
-      "is_open_access": null,
+      "is_open_access": false,
       "authors": [
         "Xinyu Zhu",
         "Yongjian Li",
@@ -140,7 +382,7 @@
       "abstract": "Abstract Layered lithium-rich oxide (LLRO) cathodes are promising high-energy cathodes that suffer from severe voltage decay, predominantly originating from TM migration via Jahn–Teller-active high-spin Mn3+. Here, we propose to regulate the spin state of Mn3+ and interrupt the order of the LiMn6 superlattice in LLROs, thus mitigating the TM migration to achieve voltage-stable LLROs. Neutron diffraction, PDF, as well as STEM analyses reveal a clear disruption of short-range order, while HERFD-XAS/XES directly verifies the spin-state transition from high-spin to low-spin Mn3+. The as-designed cathode exhibits a markedly low-voltage decay of 0.17 mV/cycle at 1 C over 500 cycles, together with high-capacity retention, high operating voltage, and excellent rate capability. The suppressed Jahn–Teller distortion of the LLROs is systematically verified to regulate transition-metal migration and structural disorder during cycling. This work has established a Jahn–Teller effect regulating strategy via spin-state engineering and local chemical ordering to address voltage decay in Mn-based cathodes for high-energy batteries.",
       "article_type": "journal-article",
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:41:47Z"
+      "discovered_at": "2026-12-23T04:55:15Z"
     },
     {
       "journal": "JACS",
@@ -149,8 +391,8 @@
       "doi": "10.1021/jacs.6c07471",
       "url": "https://doi.org/10.1021/jacs.6c07471",
       "abstract_url": "https://doi.org/10.1021/jacs.6c07471",
-      "pdf_url": null,
-      "is_open_access": null,
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c07471/69572016/jacs.6c07471.pdf",
+      "is_open_access": true,
       "authors": [
         "Hong Nhan Nong",
         "Ping Yang",
@@ -171,7 +413,7 @@
       "abstract": "Abstract High iridium content in the oxygen evolution reaction (OER) electrocatalysts for proton exchange membrane water electrolyzers (PEMWEs) is one of the main roadblocks in upscaling PEMWEs for green hydrogen production. One promising approach to reducing the Ir content is to use oxide support materials. However, the support components often are considered only as inert carriers, and strong metal–support interaction (SMSI), or more generally, catalyst–support interactions (CSIs) in electrocatalysis were often overlooked. In this study, we investigate the effect of CSIs between Ir and TiO2 in a number of selected Ir–TiO2 OER model catalysts on the OER activity, corrosion stability, as well as the electronic structures of both catalyst and support components. We show that, thanks to CSIs, the presence of TiO2 nanoparticles on top of an Ir film enhances the intrinsic OER activity as well as corrosion-related OER stability. We clarify the molecular origin of the CSIs using a unique combination of in situ X-ray synchrotron-based techniques including spatially resolved X-ray photoemission electron microscopy (XPEEM) elemental mapping, near-edge X-ray absorption fine structure (NEXAFS), low-energy electron microscopy (LEEM), and X-ray photoemission spectroscopy (XPS) depth profiling. We propose an intuitive electronic band model based on metal–semiconductor Schottky contacts to precisely account for the observed electronic structure and chemical state dynamics of Ir and Ti sites. We show how this new understanding of CSIs can be applied more generally to the design of improved catalyst–support coupling for electrochemical reactions.",
       "article_type": "journal-article",
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:41:47Z"
+      "discovered_at": "2026-12-23T04:55:15Z"
     },
     {
       "journal": "JACS",
@@ -181,7 +423,7 @@
       "url": "https://doi.org/10.1021/jacs.6c20393",
       "abstract_url": "https://doi.org/10.1021/jacs.6c20393",
       "pdf_url": null,
-      "is_open_access": null,
+      "is_open_access": false,
       "authors": [
         "Hui Chen",
         "Lei Zeng",
@@ -201,7 +443,7 @@
       "abstract": "Abstract Direct synthesis of methylamines from CO2, H2 and NH3 offers a sustainable route to valuable nitrogen-containing chemicals but suffers from poor productivity due to the lack of catalyst design principles for synergistic coactivation. Here we show that RhIn@S-1, comprising single Rh atoms embedded in partially reduced InOx clusters within Silicalite-1, enables efficient synthesis of methylamines via relay catalysis. The catalyst decouples the complex reaction network into sequential CO2 hydrogenation on Rh–In sites to a formaldehyde-like intermediate and low-barrier amination on InOx sites, suppressing competing side reactions to deliver 40% yield of methylamines with 80% selectivity at 310 °C and 5.0 MPa, surpassing earlier continuous-flow systems (&lt;6.5% yield). This relay catalysis approach provides a general strategy for C–N bond formation from CO2, positioning nitrogen-containing chemicals as a promising yet underexplored pillar of sustainable carbon utilization that couples carbon and nitrogen cycles.",
       "article_type": "journal-article",
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:41:47Z"
+      "discovered_at": "2026-12-23T04:55:15Z"
     },
     {
       "journal": "Nature Communications",
@@ -211,7 +453,7 @@
       "url": "https://doi.org/10.1038/s41467-026-81171-7",
       "abstract_url": "https://doi.org/10.1038/s41467-026-81171-7",
       "pdf_url": null,
-      "is_open_access": null,
+      "is_open_access": true,
       "authors": [
         "Alexander J. Platero",
         "Alex Maya-Romero",
@@ -226,7 +468,7 @@
       "abstract": null,
       "article_type": "journal-article",
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:41:13Z"
+      "discovered_at": "2026-12-23T04:54:40Z"
     },
     {
       "journal": "Nature Communications",
@@ -235,8 +477,8 @@
       "doi": "10.1038/s41467-026-79616-0",
       "url": "https://doi.org/10.1038/s41467-026-79616-0",
       "abstract_url": "https://doi.org/10.1038/s41467-026-79616-0",
-      "pdf_url": null,
-      "is_open_access": null,
+      "pdf_url": "https://www.nature.com/articles/s41467-026-79616-0.pdf",
+      "is_open_access": true,
       "authors": [
         "Etienne Legrain",
         "Emilie Capron",
@@ -251,37 +493,118 @@
       "abstract": "Abstract Determining the evolution of the phase relationship between Antarctic climate and atmospheric CO₂ variations across the glacial terminations is key to our understanding of the processes responsible for carbon cycle changes during global-scale warming transitions. Here we quantify the evolution of the Antarctic climate-atmospheric CO 2 phasing across the past five terminations using several statistical approaches in order to disentangle method-biased results from the climatic signal. To do so, we base our phasing analyses on new and existing high-resolution records from the EPICA Dome C ice core, namely the atmospheric CO₂ concentration and the isotopic composition of nitrogen (δ¹⁵N) which is considered a gas-phase proxy of Antarctic surface climate during terminations. Our analysis reveals that the phasing at the onset of the termination depends on the considered methodology and termination. Conversely, peak atmospheric CO₂ concentrations lag Antarctic climate change by ~500 years at the end of terminations regardless of the methodology used, a value similar to that observed during millennial-scale variability of the last glacial period. These results suggest that the final stages of deglaciations may be marked by related millennial-scale mechanisms.",
       "article_type": "journal-article",
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:41:13Z"
+      "discovered_at": "2026-12-23T04:54:40Z"
     },
     {
       "journal": "Nature Communications",
-      "title": "Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure",
-      "pub_date": "2026-12-19",
-      "doi": "10.1038/s41467-026-81238-5",
-      "url": "https://doi.org/10.1038/s41467-026-81238-5",
-      "abstract_url": "https://doi.org/10.1038/s41467-026-81238-5",
-      "pdf_url": "https://www.nature.com/articles/s41467-026-81238-5_reference.pdf",
+      "title": "Bridging electrolyte and solid electrolyte interphase design principles to enhance lithium-mediated electrochemical ammonia synthesis",
+      "pub_date": "2026-12-21",
+      "doi": "10.1038/s41467-026-80020-x",
+      "url": "https://doi.org/10.1038/s41467-026-80020-x",
+      "abstract_url": "https://doi.org/10.1038/s41467-026-80020-x",
+      "pdf_url": "https://www.nature.com/articles/s41467-026-80020-x.pdf",
       "is_open_access": true,
       "authors": [
-        "Chaochao Wei",
-        "Jiayue Peng",
-        "Tianyu Lei",
-        "Bingkun Hu",
-        "Ranhao Wu",
-        "Pengwen Xiong",
-        "Ben Xu",
-        "Ze Chen",
-        "Yuanhang Wang",
-        "Yang Shao",
-        "Linfeng Peng",
-        "Xi Chen",
-        "Jia Xie",
-        "Liangliang Li"
+        "Haldrian Iriawan",
+        "Louis Ah",
+        "Antonia Herzog",
+        "Sunmoon Yu",
+        "Alexander Nitsche",
+        "Daniel J. Zheng",
+        "Yang Shao-Horn"
       ],
       "abstract": null,
       "article_type": "journal-article",
-      "published_online": "2026-12-19T00:00:00Z",
-      "discovered_at": "2026-12-22T05:41:13Z"
+      "published_online": "2026-12-21T00:00:00Z",
+      "discovered_at": "2026-12-23T04:54:40Z"
+    },
+    {
+      "journal": "Nature Communications",
+      "title": "Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries",
+      "pub_date": "2026-12-21",
+      "doi": "10.1038/s41467-026-81318-6",
+      "url": "https://doi.org/10.1038/s41467-026-81318-6",
+      "abstract_url": "https://doi.org/10.1038/s41467-026-81318-6",
+      "pdf_url": "https://www.nature.com/articles/s41467-026-81318-6_reference.pdf",
+      "is_open_access": true,
+      "authors": [
+        "Tao Feng",
+        "Zishuai Zhang",
+        "Yili Guo",
+        "Lin Wang",
+        "Kefeng Ouyang",
+        "Yanhong Yang",
+        "Shidong Li",
+        "Jun Fan",
+        "Gang Liu",
+        "Yan Huang"
+      ],
+      "abstract": null,
+      "article_type": "journal-article",
+      "published_online": "2026-12-21T00:00:00Z",
+      "discovered_at": "2026-12-23T04:54:40Z"
+    },
+    {
+      "journal": "Nature Communications",
+      "title": "Heterophase tungsten oxide supports regulate interfacial oxygen reactivity for stable acidic oxygen evolution",
+      "pub_date": "2026-12-22",
+      "doi": "10.1038/s41467-026-81345-3",
+      "url": "https://nature.com/articles/s41467-026-81345-3",
+      "abstract_url": "https://nature.com/articles/s41467-026-81345-3",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Shaoxiong Li",
+        "Yueshuai Wang",
+        "Luqi Wang",
+        "Yicheng Li",
+        "Sung-Fu Hung",
+        "Zexuan Zheng",
+        "Liming Deng",
+        "Kang-Shun Peng",
+        "Tsung-Yi Chen",
+        "Feng Hu",
+        "Chade Lv",
+        "Yu Zhang",
+        "Yuping Wu",
+        "Shengjie Peng",
+        "Linlin Li"
+      ],
+      "abstract": null,
+      "article_type": null,
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:53:48Z"
+    },
+    {
+      "journal": "Nature Communications",
+      "title": "Ion-modulated transport in functionalized vermiculite membranes for selective lithium extraction",
+      "pub_date": "2026-12-22",
+      "doi": "10.1038/s41467-026-80315-z",
+      "url": "https://nature.com/articles/s41467-026-80315-z",
+      "abstract_url": "https://nature.com/articles/s41467-026-80315-z",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Yining Liu",
+        "Shelvey Swett",
+        "Bratin Sengupta",
+        "Yuqin Wang",
+        "Min A. Kim",
+        "Rameshwar L. Kumawat",
+        "Reginaldo J. Gomes",
+        "Shao-Wei Tsai",
+        "Omar A. Kazi",
+        "Wei Chen",
+        "Yuepeng Zhang",
+        "Alex B. F. Martinson",
+        "George C. Schatz",
+        "Jeffrey W. Elam",
+        "Seth B. Darling"
+      ],
+      "abstract": "Abstract Two-dimensional (2D) laminar membranes are promising for selective lithium extraction from aqueous resources owing to their tunable subnanometer transport channels that enable precise ion separation. However, realistic lithium separation is often complicated by coexisting ions at much higher concentrations, which are typically regarded as interferents, yet their interactions with membranes can dynamically reshape local structural and chemical environments, providing an underexploited opportunity to regulate transport. Here we report phosphoryl-functionalized vermiculite membranes that leverage coexisting ions to modulate transport, achieving Li + /Mg 2+ selectivity of 282.5 in diffusion dialysis and Li⁺/Na⁺ selectivity of 11.8 in electrodialysis. We demonstrate that monovalent alkali metal cations can effectively lock interlayers to significantly reduce multivalent cations partitioning with larger hydrated sizes, leading to sorption-dominated Li + /Mg 2+ separation in both diffusion dialysis and electrodialysis. Further direct experimental interaction studies reveal distinct monovalent cation binding strengths with the phosphoryl functional groups, which differentiate electrophoretic mobility and enable Li + /Na + and Li + /K + separation in electrodialysis. Highly selective lithium separation against both multivalent and monovalent cations is achieved simultaneously through ion-modulated transport, establishing a mechanistic handle for tuning ion separation and guiding the design of next-generation ion-selective membranes.",
+      "article_type": null,
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:53:48Z"
     },
     {
       "journal": "Nature Communications",
@@ -290,8 +613,8 @@
       "doi": "10.1038/s41467-026-80790-4",
       "url": "https://nature.com/articles/s41467-026-80790-4",
       "abstract_url": "https://nature.com/articles/s41467-026-80790-4",
-      "pdf_url": null,
-      "is_open_access": null,
+      "pdf_url": "https://www.nature.com/articles/s41467-026-80790-4_reference.pdf",
+      "is_open_access": true,
       "authors": [
         "Fangbo Yu",
         "Yilong Ren",
@@ -307,77 +630,7 @@
       "abstract": null,
       "article_type": null,
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:40:23Z"
-    },
-    {
-      "journal": "Nature Communications",
-      "title": "Bridging electrolyte and solid electrolyte interphase design principles to enhance lithium-mediated electrochemical ammonia synthesis",
-      "pub_date": "2026-12-21",
-      "doi": "10.1038/s41467-026-80020-x",
-      "url": "https://nature.com/articles/s41467-026-80020-x",
-      "abstract_url": "https://nature.com/articles/s41467-026-80020-x",
-      "pdf_url": null,
-      "is_open_access": null,
-      "authors": [
-        "Haldrian Iriawan",
-        "Louis Ah",
-        "Antonia Herzog",
-        "Sunmoon Yu",
-        "Alexander Nitsche",
-        "Daniel J. Zheng",
-        "Yang Shao-Horn"
-      ],
-      "abstract": null,
-      "article_type": null,
-      "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:40:23Z"
-    },
-    {
-      "journal": "Nature Communications",
-      "title": "Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries",
-      "pub_date": "2026-12-21",
-      "doi": "10.1038/s41467-026-81318-6",
-      "url": "https://nature.com/articles/s41467-026-81318-6",
-      "abstract_url": "https://nature.com/articles/s41467-026-81318-6",
-      "pdf_url": null,
-      "is_open_access": null,
-      "authors": [
-        "Tao Feng",
-        "Zishuai Zhang",
-        "Yili Guo",
-        "Lin Wang",
-        "Kefeng Ouyang",
-        "Yanhong Yang",
-        "Shidong Li",
-        "Jun Fan",
-        "Gang Liu",
-        "Yan Huang"
-      ],
-      "abstract": null,
-      "article_type": null,
-      "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:40:23Z"
-    },
-    {
-      "journal": "Nature Communications",
-      "title": "Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture",
-      "pub_date": "2026-12-21",
-      "doi": "10.1038/s41467-026-80780-6",
-      "url": "https://nature.com/articles/s41467-026-80780-6",
-      "abstract_url": "https://nature.com/articles/s41467-026-80780-6",
-      "pdf_url": null,
-      "is_open_access": null,
-      "authors": [
-        "Qingshuo Li",
-        "Bincheng Xu",
-        "Yahui Li",
-        "Jinli Fan",
-        "Ying Wang"
-      ],
-      "abstract": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80780-6 Electrocatalytic coupling of carbon dioxide and nitrate offers a sustainable route to urea synthesis. Here, the authors report a pulsed electrochemical carbon capture strategy to enrich carbon dioxide near active sites and coordinate reactive intermediate generation for urea synthesis.",
-      "article_type": null,
-      "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:40:20Z"
+      "discovered_at": "2026-12-23T04:53:48Z"
     },
     {
       "journal": "Nature Materials",
@@ -387,7 +640,7 @@
       "url": "https://nature.com/articles/s41563-026-02791-4",
       "abstract_url": "https://nature.com/articles/s41563-026-02791-4",
       "pdf_url": null,
-      "is_open_access": null,
+      "is_open_access": false,
       "authors": [
         "Marc Dubois",
         "Katia Guérin"
@@ -395,7 +648,7 @@
       "abstract": "Nature Materials, Published online: 21 December 2026; doi:10.1038/s41563-026-02791-4 A solid halide catholyte generates an interhalogen species in situ that weakens carbon–fluorine bonding and facilitates lithium fluoride oxidation, enabling reversible fluorine conversion in a fluorinated graphite cathode.",
       "article_type": null,
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:40:17Z"
+      "discovered_at": "2026-12-23T04:53:43Z"
     },
     {
       "journal": "Nature Materials",
@@ -405,7 +658,7 @@
       "url": "https://nature.com/articles/s41563-026-02814-0",
       "abstract_url": "https://nature.com/articles/s41563-026-02814-0",
       "pdf_url": null,
-      "is_open_access": null,
+      "is_open_access": false,
       "authors": [
         "Zeyi Wang",
         "Tengrui Wang",
@@ -421,7 +674,26 @@
       "abstract": "Nature Materials, Published online: 21 December 2026; doi:10.1038/s41563-026-02814-0 Fluorinated graphite Li||CF1.1 batteries can have a high energy density but typically cannot be recharged. Here reversible fluorine intercalation in all-solid-state cells is enabled using bromine and iodine agents in a halide catholyte.",
       "article_type": null,
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:40:17Z"
+      "discovered_at": "2026-12-23T04:53:43Z"
+    },
+    {
+      "journal": "Nature Energy",
+      "title": "Publisher Correction: Resilience implications of consumer energy resources control",
+      "pub_date": "2026-12-22",
+      "doi": "10.1038/s41560-026-02193-5",
+      "url": "https://nature.com/articles/s41560-026-02193-5",
+      "abstract_url": "https://nature.com/articles/s41560-026-02193-5",
+      "pdf_url": null,
+      "is_open_access": null,
+      "authors": [
+        "Anna Bruce",
+        "Mike Roberts",
+        "Baran Yildiz"
+      ],
+      "abstract": "Nature Energy, Published online: 22 December 2026; doi:10.1038/s41560-026-02193-5 Publisher Correction: Resilience implications of consumer energy resources control",
+      "article_type": null,
+      "published_online": "2026-12-22T00:00:00Z",
+      "discovered_at": "2026-12-23T04:53:42Z"
     },
     {
       "journal": "Nature Energy",
@@ -431,7 +703,7 @@
       "url": "https://nature.com/articles/s41560-026-02140-4",
       "abstract_url": "https://nature.com/articles/s41560-026-02140-4",
       "pdf_url": null,
-      "is_open_access": null,
+      "is_open_access": false,
       "authors": [
         "Xiaodong Hu",
         "Xiaoxiao Peng",
@@ -457,7 +729,7 @@
       "abstract": "Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with cations, enabling balanced crystallization kinetics.",
       "article_type": null,
       "published_online": "2026-12-21T00:00:00Z",
-      "discovered_at": "2026-12-22T05:40:16Z"
+      "discovered_at": "2026-12-23T04:53:42Z"
     }
   ]
 }
